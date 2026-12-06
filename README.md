@@ -5,7 +5,7 @@ for c = 5, and determines the exceptional set exactly:**
 
   wt(RM_3(2m−5, m)) = {0, 18, 24, 27, 30, 32} ∪ [33, 3^m]  for every m ≥ 6.
 
-Author: Nathan Orlando Gowda (Universitas Padjadjaran). Note: [paper/sxs_c5.pdf](paper/sxs_c5.pdf) (draft, 6 Dec 2026).
+Author: Nathan Orlando Gowda (Universitas Padjadjaran). Zenodo (all versions): [doi:10.5281/zenodo.24885703](https://doi.org/10.5281/zenodo.24885703); v1.0: doi:10.5281/zenodo.24885704. Note: [paper/sxs_c5.pdf](paper/sxs_c5.pdf) (draft, 6 Dec 2026).
 
 | Statement | Status |
 |---|---|
