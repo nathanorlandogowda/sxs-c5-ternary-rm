@@ -1,0 +1,65 @@
+w=27 R0: |T2|=27 E=0 dim K0=10 rank-left=14
+   outside g1 patterns: 1 (by size [1])
+   g1 candidates=59049 queries=59049 hits=2187
+   time 12.4s
+   example: weight 27 degree 4
+w=27 R1: |T2|=27 E=0 dim K0=7 rank-left=11
+   outside g1 patterns: 1 (by size [1])
+   g1 candidates=2187 queries=2187 hits=243
+   time 9.2s
+   example: weight 27 degree 5
+w=27 R2: |T2|=27 E=0 dim K0=6 rank-left=10
+   outside g1 patterns: 1 (by size [1])
+   g1 candidates=729 queries=729 hits=243
+   time 9.1s
+   example: weight 27 degree 5
+w=28 R0: |T2|=27 E=1 dim K0=10 rank-left=14
+   outside g1 patterns: 1 (by size [1])
+   g1 candidates=59049 queries=59049 hits=0
+   time 13.5s
+w=28 R1: |T2|=27 E=1 dim K0=7 rank-left=11
+   outside g1 patterns: 1 (by size [1])
+   g1 candidates=2187 queries=2187 hits=0
+   time 9.9s
+w=28 R2: |T2|=27 E=1 dim K0=6 rank-left=10
+   outside g1 patterns: 1 (by size [1])
+   g1 candidates=729 queries=729 hits=0
+   time 9.3s
+w=29 R0: |T2|=27 E=2 dim K0=10 rank-left=14
+   outside g1 patterns: 1 (by size [1, 0])
+   g1 candidates=59049 queries=59049 hits=0
+   time 12.7s
+w=29 R1: |T2|=27 E=2 dim K0=7 rank-left=11
+   outside g1 patterns: 1 (by size [1, 0])
+   g1 candidates=2187 queries=2187 hits=0
+   time 9.0s
+w=29 R2: |T2|=27 E=2 dim K0=6 rank-left=10
+   outside g1 patterns: 1 (by size [1, 0])
+   g1 candidates=729 queries=729 hits=0
+   time 10.0s
+w=30 R0: |T2|=27 E=3 dim K0=10 rank-left=14
+   outside g1 patterns: 1 (by size [1, 0])
+   g1 candidates=59049 queries=6436341 hits=6318
+   time 97.9s
+   example: weight 30 degree 5
+w=30 R1: |T2|=27 E=3 dim K0=7 rank-left=11
+   outside g1 patterns: 1 (by size [1, 0])
+   g1 candidates=2187 queries=238383 hits=0
+   time 12.4s
+w=30 R2: |T2|=27 E=3 dim K0=6 rank-left=10
+   outside g1 patterns: 1 (by size [1, 0])
+   g1 candidates=729 queries=79461 hits=486
+   time 10.2s
+   example: weight 30 degree 5
+w=31 R0: |T2|=27 E=4 dim K0=10 rank-left=14
+   outside g1 patterns: 1 (by size [1, 0, 0])
+   g1 candidates=59049 queries=6436341 hits=0
+   time 99.9s
+w=31 R1: |T2|=27 E=4 dim K0=7 rank-left=11
+   outside g1 patterns: 1 (by size [1, 0, 0])
+   g1 candidates=2187 queries=238383 hits=0
+   time 13.3s
+w=31 R2: |T2|=27 E=4 dim K0=6 rank-left=10
+   outside g1 patterns: 19 (by size [1, 0, 18])
+   g1 candidates=13851 queries=197559 hits=0
+   time 13.4s

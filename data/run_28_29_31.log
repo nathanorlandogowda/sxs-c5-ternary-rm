@@ -1,0 +1,18 @@
+w=28 N18: |T2|=18 E=10 dim K0=4 rank-left=17
+   outside g1 patterns: 241 (by size [1, 0, 0, 24, 108, 108])
+   g1 candidates=19521 queries=35561187 hits=0
+   time 466.1s
+w=28 N24: |T2|=24 E=4 dim K0=5 rank-left=12
+   outside g1 patterns: 1 (by size [1, 0, 0])
+   g1 candidates=243 queries=27945 hits=0
+   time 2.0s
+w=29 N18: |T2|=18 E=11 dim K0=4 rank-left=17
+   outside g1 patterns: 241 (by size [1, 0, 0, 24, 108, 108])
+   g1 candidates=19521 queries=119174571 hits=0
+   time 1517.7s
+w=29 N24: |T2|=24 E=5 dim K0=5 rank-left=12
+   outside g1 patterns: 1 (by size [1, 0, 0])
+   g1 candidates=243 queries=27945 hits=0
+   time 1.7s
+w=31 N18: |T2|=18 E=13 dim K0=4 rank-left=17
+   outside g1 patterns: 1657 (by size [1, 0, 0, 24, 108, 108, 1416])

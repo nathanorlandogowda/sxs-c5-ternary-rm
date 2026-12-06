@@ -1,0 +1,5 @@
+weights of RM(3,3) below 8: [0, 6]
+g2 = 0: weights lie in the SUPERSET 2|g1|+3j (j unconstrained): [0, 3, 6, 9, 12]
+g1 candidates checked: 115830
+superset of the weights <= 14 of RM_3(4,4) (exact for g2 != 0): [0, 3, 6, 9, 12]
+forbidden targets present: []

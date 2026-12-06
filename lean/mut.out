@@ -1,0 +1,17 @@
+D:/research/conjecture3/hunt4a_neighbours/sxs/lean/SxsC5Mut.lean:54:41: error: Tactic `decide` proved that the proposition
+  forced 21 8 1 = true
+is false
+D:/research/conjecture3/hunt4a_neighbours/sxs/lean/SxsC5Mut.lean:55:41: error: Tactic `decide` proved that the proposition
+  forced 22 8 4 = true
+is false
+D:/research/conjecture3/hunt4a_neighbours/sxs/lean/SxsC5Mut.lean:56:41: error: Tactic `decide` proved that the proposition
+  forced 23 4 1 = true
+is false
+D:/research/conjecture3/hunt4a_neighbours/sxs/lean/SxsC5Mut.lean:57:46: error: Tactic `decide` proved that the proposition
+  forced 20 1000 136 = true
+is false
+D:/research/conjecture3/hunt4a_neighbours/sxs/lean/SxsC5Mut.lean:58:38: error: Tactic `decide` proved that the proposition
+  noSplit 19 = true
+is false
+'SxsC5.no_weight' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+EXIT 1

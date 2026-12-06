@@ -1,0 +1,30 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "Gowda, Nathan Orlando",
+   "affiliation": "Universitas Padjadjaran",
+   "orcid": "0009-0008-6953-8905"
+  }
+ ],
+ "license": "CC-BY-4.0",
+ "access_right": "open",
+ "title": "The weight spectrum of the ternary Reed-Muller codes RM_3(2m-5, m)",
+ "description": "<p>Proves Conjecture 1 of Shi, Xing and Sol&eacute; (arXiv:2609.13653) for c = 5 and determines the exceptional set exactly: the weight set of RM_3(2m-5, m) is {0, 18, 24, 27, 30, 32} together with every integer from 33 to 3^m, for every m &ge; 6. Weights 19-23 are excluded by a counting argument (arithmetic core in Lean 4); weights 25, 26, 28, 29, 31 by a projection lemma and an exact finite computation in two independent implementations; the interval by certified words and the three-sum lemma. Includes the note, code, certificates, logs and Lean files.</p><p>Computations and drafting were assisted by an AI system; all results were checked as described in the note.</p>",
+ "keywords": [
+  "generalized Reed-Muller codes",
+  "ternary codes",
+  "weight spectrum",
+  "finite fields",
+  "Lean 4"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "arXiv:2609.13653",
+   "relation": "references",
+   "resource_type": "publication-preprint",
+   "scheme": "arxiv"
+  }
+ ]
+}

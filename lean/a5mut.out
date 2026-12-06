@@ -1,0 +1,15 @@
+SxsA5Mut.lean:3:45: error: Tactic `decide` proved that the proposition
+  ∀ p ≤ 29, p * (29 - p) < 210
+is false
+SxsA5Mut.lean:5:78: error: Tactic `decide` proved that the proposition
+  ∀ p ≤ 28,
+    2 * 364 - Nat.choose 28 2 - 30 ≤ (28 - p).choose 2 + p.choose 2 →
+      ((28 - p).choose 2 + p.choose 2 + 2 * (p * (28 - p))) % 3 ≠ 364 % 3
+is false
+SxsA5Mut.lean:7:38: error: Tactic `decide` proved that the proposition
+  ∀ w ∈ {25, 26, 27, 28, 29, 31}, ∀ g ∈ {0, 9, 12, 15}, ∀ j < 12, 2 * g + 3 * j ≠ w
+is false
+SxsA5Mut.lean:8:87: error: Tactic `decide` proved that the proposition
+  ∀ w ∈ {28, 29, 30}, 3 * (121 * (w - 27)) < 2 * w.choose 2
+is false
+exit 1

@@ -1,0 +1,22 @@
+w=30 N24: |T2|=24 E=6 patterns=39 by size [1, 0, 0, 38] g1=9477
+   HIT verified: weight 30 degree 5
+   HIT verified: weight 30 degree 5
+   HIT verified: weight 30 degree 5
+w=30 |T2|=24 E=6: g1=9477 queries=1828575 hits=9477 (verified shown: 3)
+all words written: 13122
+w=30 g2_w27_reps.txt:0: |T2|=27 E=3 patterns=1 by size [1, 0] g1=59049
+   HIT verified: weight 30 degree 5
+   HIT verified: weight 30 degree 5
+   HIT verified: weight 30 degree 5
+w=30 |T2|=27 E=3: g1=59049 queries=6436341 hits=6318 (verified shown: 3)
+all words written: 56862
+w=30 g2_w27_reps.txt:1: |T2|=27 E=3 patterns=1 by size [1, 0] g1=2187
+w=30 |T2|=27 E=3: g1=2187 queries=238383 hits=0 (verified shown: 0)
+all words written: 0
+w=30 g2_w27_reps.txt:2: |T2|=27 E=3 patterns=1 by size [1, 0] g1=729
+   HIT verified: weight 30 degree 5
+   HIT verified: weight 30 degree 5
+   HIT verified: weight 30 degree 5
+w=30 |T2|=27 E=3: g1=729 queries=79461 hits=486 (verified shown: 3)
+all words written: 2916
+DONE

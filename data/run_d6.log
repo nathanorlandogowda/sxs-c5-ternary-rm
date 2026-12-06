@@ -1,0 +1,13 @@
+== g1dump/w30words_N24.txt
+n=5 E=1: words=13122 (with all projections <= w-3: 0) kernel dims {6: 13122} solutions=0
+   first solution for word 1 count 729
+n=5 E=0: words=13122 (with all projections <= w-3: 0) kernel dims {6: 13122} solutions=9565938
+== g1dump/w30words_g2_w27_reps_txt_0.txt
+n=5 E=1: words=56862 (with all projections <= w-3: 0) kernel dims {7: 56862} solutions=0
+   first solution for word 1 count 243
+n=5 E=0: words=56862 (with all projections <= w-3: 0) kernel dims {7: 56862} solutions=13817466
+== g1dump/w30words_g2_w27_reps_txt_2.txt
+n=5 E=1: words=2916 (with all projections <= w-3: 0) kernel dims {6: 2916} solutions=0
+   first solution for word 1 count 729
+n=5 E=0: words=2916 (with all projections <= w-3: 0) kernel dims {6: 2916} solutions=2125764
+DONE

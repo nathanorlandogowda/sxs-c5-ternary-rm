@@ -1,0 +1,31 @@
+w=28 N18: |T2|=18 E=10 patterns=241 by size [1, 0, 0, 24, 108, 108] g1=19521
+w=28 |T2|=18 E=10: g1=19521 queries=35561187 hits=0 (verified shown: 0)
+w=28 N24: |T2|=24 E=4 patterns=1 by size [1, 0, 0] g1=243
+w=28 |T2|=24 E=4: g1=243 queries=27945 hits=0 (verified shown: 0)
+w=28 g2_w27_reps.txt:0: |T2|=27 E=1 patterns=1 by size [1] g1=59049
+w=28 |T2|=27 E=1: g1=59049 queries=59049 hits=0 (verified shown: 0)
+w=28 g2_w27_reps.txt:1: |T2|=27 E=1 patterns=1 by size [1] g1=2187
+w=28 |T2|=27 E=1: g1=2187 queries=2187 hits=0 (verified shown: 0)
+w=28 g2_w27_reps.txt:2: |T2|=27 E=1 patterns=1 by size [1] g1=729
+w=28 |T2|=27 E=1: g1=729 queries=729 hits=0 (verified shown: 0)
+w=29 N18: |T2|=18 E=11 patterns=241 by size [1, 0, 0, 24, 108, 108] g1=19521
+w=29 |T2|=18 E=11: g1=19521 queries=119174571 hits=0 (verified shown: 0)
+w=29 N24: |T2|=24 E=5 patterns=1 by size [1, 0, 0] g1=243
+w=29 |T2|=24 E=5: g1=243 queries=27945 hits=0 (verified shown: 0)
+w=29 g2_w27_reps.txt:0: |T2|=27 E=2 patterns=1 by size [1, 0] g1=59049
+w=29 |T2|=27 E=2: g1=59049 queries=59049 hits=0 (verified shown: 0)
+w=29 g2_w27_reps.txt:1: |T2|=27 E=2 patterns=1 by size [1, 0] g1=2187
+w=29 |T2|=27 E=2: g1=2187 queries=2187 hits=0 (verified shown: 0)
+w=29 g2_w27_reps.txt:2: |T2|=27 E=2 patterns=1 by size [1, 0] g1=729
+w=29 |T2|=27 E=2: g1=729 queries=729 hits=0 (verified shown: 0)
+w=31 N18: |T2|=18 E=13 patterns=1657 by size [1, 0, 0, 24, 108, 108, 1416] g1=134217
+w=31 |T2|=18 E=13: g1=134217 queries=1592973459 hits=0 (verified shown: 0)
+w=31 N24: |T2|=24 E=7 patterns=39 by size [1, 0, 0, 38] g1=9477
+w=31 |T2|=24 E=7: g1=9477 queries=1828575 hits=0 (verified shown: 0)
+w=31 g2_w27_reps.txt:0: |T2|=27 E=4 patterns=1 by size [1, 0, 0] g1=59049
+w=31 |T2|=27 E=4: g1=59049 queries=6436341 hits=0 (verified shown: 0)
+w=31 g2_w27_reps.txt:1: |T2|=27 E=4 patterns=1 by size [1, 0, 0] g1=2187
+w=31 |T2|=27 E=4: g1=2187 queries=238383 hits=0 (verified shown: 0)
+w=31 g2_w27_reps.txt:2: |T2|=27 E=4 patterns=19 by size [1, 0, 18] g1=13851
+w=31 |T2|=27 E=4: g1=13851 queries=197559 hits=0 (verified shown: 0)
+DONE

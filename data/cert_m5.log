@@ -1,0 +1,6 @@
+FOUND m=5 c=5 w=193 deg=5 it=1040
+FOUND m=5 c=5 w=196 deg=5 it=238
+notfound m=5 c=5 w=238 best_gap=1
+notfound m=5 c=5 w=239 best_gap=3
+notfound m=5 c=5 w=241 best_gap=5
+notfound m=5 c=5 w=242 best_gap=7

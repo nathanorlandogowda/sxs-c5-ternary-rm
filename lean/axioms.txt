@@ -1,0 +1,2 @@
+'SxsC5.no_weight' depends on axioms: [propext, Classical.choice, Quot.sound]  (Lean 4.36.0 + Mathlib v4.36.0, 9m0s, exit 0)
+'SxsA5' (single_pair_dirs, caps, lemmaZ, line_bounds, d5_28_29, d5_31, losses_*, d6_28, d6_29, d6_31_*) compiled, exit 0, 7m01s; axioms: at most [propext, Classical.choice, Quot.sound]
