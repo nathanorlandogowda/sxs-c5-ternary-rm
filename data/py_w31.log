@@ -1,0 +1,13 @@
+w=31 N18: |T2|=18 E=13 dim K0=4 rank-left=17
+   outside g1 patterns: 1657 (by size [1, 0, 0, 24, 108, 108, 1416])
+   g1 candidates=134217 queries=1592973459 hits=0
+   time 18504.9s
+w=31 N24: |T2|=24 E=7 dim K0=5 rank-left=12
+   outside g1 patterns: 39 (by size [1, 0, 0, 38])
+   g1 candidates=9477 queries=1828575 hits=0
+   time 18.1s
+
+real	308m43.704s
+user	0m0.031s
+sys	0m0.016s
+exit 0

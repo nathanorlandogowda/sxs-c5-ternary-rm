@@ -1,0 +1,8 @@
+W=18: words counted 9360 (accepted S3-classes 2379), invariant classes 1
+ class 0: count 9360  stab -1  orbit -1  MISMATCH
+   rep:000000000000000000000000000000000000000000000000000000012012012012012012012012012
+some class is not a single orbit (or non-spanning support)
+W=24: words counted 505440 (accepted S3-classes 96174), invariant classes 1
+ class 0: count 505440  stab 7776  orbit 505440  = single orbit
+   rep:000000000000000000000000000000012021000012021000012021000021012000021012000021012
+ALL CLASSES ARE SINGLE ORBITS

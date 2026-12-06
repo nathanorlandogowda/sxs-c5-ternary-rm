@@ -1,0 +1,11 @@
+RM(3,3) words of weight <= 12: 1878631
+  by weight: 0:1 6:936 8:12636 9:35646 10:151632 11:454896 12:1222884
+RM(3,4) words of weight <= 24 by weight: 0:1 18:9360 24:505440
+words failing the RM(3,4) parity check: 0
+orbit of N18 (weight 18): size 9360, contained in the found set: 9360; found words of that weight: 9360 -> CLASSIFIED (single orbit)
+orbit of N24 (weight 24): size 505440, contained in the found set: 505440; found words of that weight: 505440 -> CLASSIFIED (single orbit)
+
+real	0m25.000s
+user	0m0.000s
+sys	0m0.046s
+exit 0

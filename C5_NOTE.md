@@ -333,3 +333,27 @@ Annealing is too weak to count as evidence: it missed 59, which exists.
 - Both are multi-day computations. Alternatives: a SAT/CP model with strong symmetry breaking, or a new structural
   lemma, e.g. from the rigidity at D = 6 that every 3-dimensional projection lies in RM(0,3), i.e. is constant.
 - The general-c interval theorem should NOT be pursued: c = 6 is evidence against it.
+
+## Session 8 (6 Dec 2026): c = 6 reduced to four codewords of RM_3(8,7) (PROVEN); exact absence NOT reached
+- Prior-work gate: arXiv 2609.13653 still v1 only; arXiv GRM/ternary-RM feeds to Dec 2026 show no c ≥ 5 result.
+  Semantic Scholar citers: not checked (HTTP 429).
+- **Theorem (PROVEN, computer-certified).** (1) {27,36,45,48} ⊆ W_6(6); [51,3^m] \ F ⊆ W_6(m) for all m ≥ 7,
+  F = {55,56,58,65}. (2) w ∈ F occurs for some m iff at m = 7 (C(65,2) = 2080 < 3280 = P_8), never for m ≤ 5 (Ax).
+  (3) SXS Conj 1 for c = 6 ⇔ F ⊆ wt RM_3(8,7); then m_0(6) ≤ 7 and A_6 = W_6(7) ∩ [27,50].
+  General: Prop. "every weight is decided at D* = max{D : P_D ≤ C(w,2)}" for every c.
+  - Certificate `cert/c6_m6.txt` (611 words): verify_cert.py (numpy Lagrange) and c6x/certchk.c (C butterfly), both
+    bad = 0; closure to m = 7 and m = 8 leaves exactly F (C and Python). Induction step (t ≥ 2187) and the
+    F-free/full steps, caps, Ax, no-zero-projection, gluing arithmetic: `lean/SxsC6.lean` (exit 0, standard axioms).
+- Why the exact answer was not reached: the analogue of the c = 5 D = 5/6 search needs the words of weight ≤ 63 of
+  RM_3(4,5) and ≤ 64 of RM_3(6,6) up to AGL; at D = 7 a smallest witness is near-Sidon (≥ 701/646/533/106 single-pair
+  directions for 55/56/58/65), so pigeonhole alone does not close it (projections of weight w−1, w−2 all exist).
+  Tried by hand (no contradiction): mod-3 line/plane sums of X_v on PG(6,3); 3-dim projections into RM_3(2,4);
+  "clean plane" sign counting (contradiction exists IF a plane of PG(6,3) has all 13 directions single-pair, but the
+  multi-pair set (≤ 392 points for 55) can block all planes, Bose–Burton bound 121).
+- Paper v2 draft: releases_dec6/sxs-c56/paper/sxs_c56.pdf (+ audit.py). v1.0 release untouched.
+- Session 8, later: 3 review rounds with parallel referee subagents (proofs, recomputation, literature/editor) applied;
+  paper retitled ("... RM_3(2m−5,m), and a finite reduction for RM_3(2m−6,m)"), Computations section + Declarations added.
+  New double-checks: Python slicecost.py w=31 N18 (5h09) = C exactly (134217 g1, 1592973459 queries, 0 hits); Python
+  w=30 hit/query counts = C for N24, R0, R1, R2; projcheck.c (C) confirms none of the 72900 candidates has all
+  projections ≤ 27; classify_w reproduces 9360/505440. Weight-27 classification of RM_3(3,4) still single-program
+  (used only for w=31) — stated in the paper. audit.py: 110 checks, bites on a planted error.

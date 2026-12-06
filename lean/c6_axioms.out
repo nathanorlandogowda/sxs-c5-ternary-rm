@@ -1,0 +1,6 @@
+'SxsC6.step_without_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SxsC6.step_full' depends on axioms: [propext, Quot.sound]
+'SxsC6.cap8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SxsC6.no_zero_proj_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SxsC6.not_glued' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
