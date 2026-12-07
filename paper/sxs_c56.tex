@@ -68,7 +68,7 @@ $A_6=W_6(7)\cap[27,50]$.
 \end{theorem}
 Theorem~\ref{thm:55} shows that $55$ is not a weight of $\RM_3(8,7)$, so Conjecture~\ref{conj} fails for $c=6$; the other three weights $56,58,65$ of $E$ remain undecided (Conjecture~\ref{conj:c6} in Section~\ref{sec:c6}). Section~\ref{sec:tools} collects the tools, Sections~\ref{sec:gap},
 \ref{sec:int} and~\ref{sec:main} prove the results for $c=5$, Section~\ref{sec:c6} treats $c=6$, and
-Appendix~\ref{sec:comp} describes the computations: every finite search and every certificate was run by two independent programs, the arithmetic of the proofs for $c=5$ and of the dimension bounds for $c=6$ was also checked in Lean~4 (the arithmetic of Theorem~\ref{thm:55} was not), and all files are archived on Zenodo.
+Appendix~\ref{sec:comp} describes the computations: every finite search and every certificate was run by two independent programs, the arithmetic of the proofs for $c=5$ and of the dimension bounds for $c=6$ was also checked in Lean~4, including the counting and arithmetic steps of Theorem~\ref{thm:55}, but not its geometric lemmas or the exhaustive searches, and all files are archived on Zenodo.
 
 \section{Notation and tools}\label{sec:tools}
 $\RM_3(r,m)$ is the code of value tables on $\F_3^m$ of polynomials of degree at most $r$ with every exponent at most
@@ -445,7 +445,7 @@ at $m=6$ and seeds $1,2,3,4$ at $m=7$.
 contradiction), of the proof of Theorem~\ref{thm:main} (Lemma~\ref{lem:zero}, the dimension caps, the counting in the cases
 $D=5$ and $D=6$, the pigeonhole count and the mod-$3$ step) and of Section~\ref{sec:c6} (the dimension bounds, the
 non-divisibility by $3$, the vanishing-projection arithmetic, the exclusion of gluing and both induction steps) is
-formalised in Lean~4 with Mathlib. The exhaustive searches themselves are not
+formalised in Lean~4 with Mathlib. The counting and arithmetic steps of Theorem~\ref{thm:55} are formalised in the same way (file \texttt{SxsW55.lean}; two deliberately false variants are rejected): the pigeonhole steps, the table of losses forcing $|G|\in\{48,51,54\}$, the divisibility of the weights of $\RM_3(4,5)$ by $3$ (through the Chevalley--Warning theorem in Mathlib), the slice bound and the list of the $21$ admissible slice triples. The geometric lemmas of that proof and the exhaustive searches themselves are not
 formalised. A script recomputes every number printed in this paper, or checks it against the logs, and compares it with
 the source.
 
