@@ -1,0 +1,1 @@
+ctl4: tested=3000 single_pair=1020 (eq 532, opp 488) found=1020 missed=0 hits_failing_verification_words=0

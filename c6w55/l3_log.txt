@@ -1,0 +1,25 @@
+G 0 w=54 rank=49 dimK=5 dc=0 configs=1 B=1 | g2: 53:0 54:1 badchk=0 | completion combos=1 maxdc=0 hits=0 verified=0 | t=0s
+G 1 w=54 rank=45 dimK=9 dc=4 configs=1 B=81 | g2: 53:0 54:5 badchk=0 | completion combos=93 maxdc=4 hits=0 verified=0 | t=0s
+G 2 w=54 rank=43 dimK=11 dc=6 configs=1 B=729 | g2: 53:0 54:9 badchk=0 | completion combos=945 maxdc=6 hits=0 verified=0 | t=0s
+G 3 w=54 rank=45 dimK=9 dc=3 configs=1 B=27 | g2: 53:0 54:3 badchk=0 | completion combos=29 maxdc=3 hits=0 verified=0 | t=0s
+G 4 w=54 rank=40 dimK=14 dc=9 configs=1 B=19683 | g2: 53:0 54:105 badchk=0 | completion combos=22491 maxdc=9 hits=0 verified=0 | t=2s
+G 5 w=54 rank=47 dimK=7 dc=1 configs=1 B=3 | g2: 53:0 54:1 badchk=0 | completion combos=3 maxdc=1 hits=0 verified=0 | t=2s
+G 6 w=51 rank=45 dimK=6 dc=1 configs=1 B=3 | g2: 53:0 54:0 badchk=0 | completion combos=0 maxdc=0 hits=0 verified=0 | t=2s
+G 7 w=48 rank=43 dimK=5 dc=0 configs=16 B=16 | g2: 53:0 54:0 badchk=0 | completion combos=0 maxdc=0 hits=0 verified=0 | t=2s
+G 8 w=54 rank=47 dimK=7 dc=1 configs=1 B=3 | g2: 53:0 54:1 badchk=0 | completion combos=3 maxdc=1 hits=0 verified=0 | t=2s
+G 9 w=48 rank=42 dimK=6 dc=0 configs=0 B=0 | g2: 53:0 54:0 badchk=0 | completion combos=0 maxdc=0 hits=0 verified=0 | t=2s
+G 10 w=54 rank=45 dimK=9 dc=3 configs=1 B=27 | g2: 53:0 54:3 badchk=0 | completion combos=29 maxdc=3 hits=0 verified=0 | t=2s
+G 11 w=54 rank=45 dimK=9 dc=3 configs=1 B=27 | g2: 53:0 54:11 badchk=0 | completion combos=53 maxdc=3 hits=0 verified=0 | t=10s
+G 12 w=54 rank=48 dimK=6 dc=0 configs=1 B=1 | g2: 53:0 54:1 badchk=0 | completion combos=1 maxdc=0 hits=0 verified=0 | t=10s
+G 13 w=54 rank=44 dimK=10 dc=5 configs=1 B=243 | g2: 53:0 54:9 badchk=0 | completion combos=267 maxdc=5 hits=0 verified=0 | t=10s
+G 14 w=54 rank=47 dimK=7 dc=1 configs=1 B=3 | g2: 53:0 54:1 badchk=0 | completion combos=3 maxdc=1 hits=0 verified=0 | t=10s
+G 15 w=54 rank=47 dimK=7 dc=1 configs=1 B=3 | g2: 53:0 54:1 badchk=0 | completion combos=3 maxdc=1 hits=0 verified=0 | t=10s
+G 16 w=48 rank=42 dimK=6 dc=0 configs=4 B=4 | g2: 53:0 54:1 badchk=0 | completion combos=3 maxdc=1 hits=0 verified=0 | t=10s
+G 17 w=54 rank=45 dimK=9 dc=3 configs=1 B=27 | g2: 53:0 54:11 badchk=0 | completion combos=53 maxdc=3 hits=0 verified=0 | t=14s
+G 18 w=54 rank=45 dimK=9 dc=3 configs=1 B=27 | g2: 53:0 54:3 badchk=0 | completion combos=29 maxdc=3 hits=0 verified=0 | t=14s
+G 19 w=54 rank=40 dimK=14 dc=9 configs=1 B=19683 | g2: 53:0 54:105 badchk=0 | completion combos=22491 maxdc=9 hits=0 verified=0 | t=19s
+G 20 w=51 rank=45 dimK=6 dc=0 configs=1 B=1 | g2: 53:0 54:0 badchk=0 | completion combos=0 maxdc=0 hits=0 verified=0 | t=19s
+G 21 w=51 rank=43 dimK=8 dc=2 configs=1 B=9 | g2: 53:6 54:2 badchk=0 | completion combos=6 maxdc=1 hits=0 verified=0 | t=31s
+G 22 w=54 rank=45 dimK=9 dc=4 configs=1 B=81 | g2: 53:0 54:1 badchk=0 | completion combos=81 maxdc=4 hits=0 verified=0 | t=31s
+L3/L4 TOTAL: G=23 g2 words 53:6 54:274 (badchk=0) g2 orbit reps 53:1 54:21 | completion combos=46584 hits=0 verified=0 | t=139s
+control (../c6exact/sA_bases.txt): tested=6000 found=6000

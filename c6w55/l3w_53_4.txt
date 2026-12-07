@@ -1,0 +1,24 @@
+G 0 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=0s
+G 1 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=0s
+G 2 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=0s
+G 3 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=0s
+G 4 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=0s
+G 5 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=0s
+G 6 w=51 rank=45 dc=1 configs=1 B=3 | g W=53 P=4: 0 badchk=0 nodes=4134 | t=1s
+G 7 w=48 rank=43 dc=0 configs=17 B=17 | g W=53 P=4: 0 badchk=0 nodes=235251 | t=1s
+G 8 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=1s
+G 9 w=48 rank=42 dc=0 configs=1 B=1 | g W=53 P=4: 0 badchk=0 nodes=234467 | t=1s
+G 10 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=1s
+G 11 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=1s
+G 12 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=1s
+G 13 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=1s
+G 14 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=1s
+G 15 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=1s
+G 16 w=48 rank=42 dc=0 configs=4 B=4 | g W=53 P=4: 0 badchk=0 nodes=234614 | t=1s
+G 17 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=1s
+G 18 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=1s
+G 19 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=1s
+G 20 w=51 rank=45 dc=0 configs=1 B=1 | g W=53 P=4: 0 badchk=0 nodes=1378 | t=1s
+G 21 w=51 rank=43 dc=2 configs=1 B=9 | g W=53 P=4: 6 badchk=0 nodes=12402 | t=1s
+G 22 w=54 rank=0 dc=0 configs=0 B=0 | g W=53 P=4: 0 badchk=0 nodes=0 | t=1s
+TOTAL W=53 P=4: words=6 badchk=0 t=1s

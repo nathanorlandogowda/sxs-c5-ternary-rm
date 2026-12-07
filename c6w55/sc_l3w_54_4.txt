@@ -1,0 +1,25 @@
+G 0 w=54 configs=1 dc=0 words W=54 P=4: 1 (l3w.c 1) OK
+G 1 w=54 configs=1 dc=4 words W=54 P=4: 5 (l3w.c 5) OK
+G 2 w=54 configs=1 dc=6 words W=54 P=4: 9 (l3w.c 9) OK
+G 3 w=54 configs=1 dc=3 words W=54 P=4: 3 (l3w.c 3) OK
+G 4 w=54 configs=1 dc=9 words W=54 P=4: 105 (l3w.c 105) OK
+G 5 w=54 configs=1 dc=1 words W=54 P=4: 1 (l3w.c 1) OK
+G 6 w=51 configs=1 dc=1 words W=54 P=4: 0 (l3w.c 0) OK
+G 7 w=48 configs=17 dc=0 words W=54 P=4: 0 (l3w.c 0) OK
+G 8 w=54 configs=1 dc=1 words W=54 P=4: 1 (l3w.c 1) OK
+G 9 w=48 configs=1 dc=0 words W=54 P=4: 0 (l3w.c 0) OK
+G 10 w=54 configs=1 dc=3 words W=54 P=4: 3 (l3w.c 3) OK
+G 11 w=54 configs=1 dc=3 words W=54 P=4: 11 (l3w.c 11) OK
+G 12 w=54 configs=1 dc=0 words W=54 P=4: 1 (l3w.c 1) OK
+G 13 w=54 configs=1 dc=5 words W=54 P=4: 9 (l3w.c 9) OK
+G 14 w=54 configs=1 dc=1 words W=54 P=4: 1 (l3w.c 1) OK
+G 15 w=54 configs=1 dc=1 words W=54 P=4: 1 (l3w.c 1) OK
+G 16 w=48 configs=5 dc=0 words W=54 P=4: 1 (l3w.c 1) OK
+G 17 w=54 configs=1 dc=3 words W=54 P=4: 11 (l3w.c 11) OK
+G 18 w=54 configs=1 dc=3 words W=54 P=4: 3 (l3w.c 3) OK
+G 19 w=54 configs=1 dc=9 words W=54 P=4: 105 (l3w.c 105) OK
+G 20 w=51 configs=1 dc=0 words W=54 P=4: 0 (l3w.c 0) OK
+G 21 w=51 configs=1 dc=2 words W=54 P=4: 2 (l3w.c 2) OK
+G 22 w=54 configs=1 dc=4 words W=54 P=4: 1 (l3w.c 1) OK
+L3 generic second check W=54 P=4: words=274 counts identical to l3w.c: True
+exit=0
