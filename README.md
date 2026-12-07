@@ -1,11 +1,11 @@
-# Weight spectra of the ternary Reed–Muller codes RM_3(2m−5, m), and a finite reduction for RM_3(2m−6, m) (v2.1)
+# Weight spectra of the ternary Reed–Muller codes RM_3(2m−5, m), and the failure of a conjecture for RM_3(2m−6, m) (v2.2)
 
 **Proves Conjecture 1 of M. Shi, Z. Xing and P. Solé, *Weight spectra of some families of GRM codes*, arXiv:2609.13653,
 for c = 5, and determines the exceptional set exactly:**
 
   wt(RM_3(2m−5, m)) = {0, 18, 24, 27, 30, 32} ∪ [33, 3^m]  for every m ≥ 6.
 
-Author: Nathan Orlando Gowda (Universitas Padjadjaran). Zenodo (all versions): [doi:10.5281/zenodo.24885703](https://doi.org/10.5281/zenodo.24885703); v1.0: doi:10.5281/zenodo.24885704. Paper: [paper/sxs_c56.pdf](paper/sxs_c56.pdf) (v2.1, 7 Dec 2026: data-availability links filled in; v2.0: doi:10.5281/zenodo.24898881). Number audit: `python -I paper/audit.py` (110 checks). Three strict review rounds applied (paper_r0–r3.tex backups).
+Author: Nathan Orlando Gowda (Universitas Padjadjaran). Zenodo (all versions): [doi:10.5281/zenodo.24885703](https://doi.org/10.5281/zenodo.24885703); v1.0: doi:10.5281/zenodo.24885704. Paper: [paper/sxs_c56.pdf](paper/sxs_c56.pdf) (v2.1, 7 Dec 2026: data-availability links filled in; v2.0: doi:10.5281/zenodo.24898881). **v2.2 (7 Dec 2026): 55 is not a weight of any RM_3(2m−6, m), so Conjecture 1 of Shi–Xing–Solé fails for c = 6** (the weight-55 theorem of Section 6; 56, 58, 65 remain open). Proofs of the reductions and the exact computation (two independent programs, C and Python) are in [`c6w55/`](c6w55) (`PROOFS.md`, `RESULT.md`, sources, logs; the control file `../c6exact/sA_bases.txt` used by `l3.c` is large and not included). The paper in `paper/` is now the journal-format text (same mathematics). Number audit: `python -I paper/audit.py` (132 checks). Three strict review rounds applied (paper_r0–r3.tex backups).
 
 | Statement | Status |
 |---|---|

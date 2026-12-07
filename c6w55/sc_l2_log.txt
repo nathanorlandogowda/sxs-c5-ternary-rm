@@ -1,0 +1,28 @@
+triples [(12, 18, 18), (15, 15, 18), (15, 15, 21), (15, 16, 17), (15, 16, 20), (15, 17, 19), (15, 17, 22), (15, 18, 18), (15, 18, 21), (15, 19, 20), (16, 16, 16), (16, 16, 19), (16, 16, 22), (16, 17, 18), (16, 17, 21), (16, 18, 20), (16, 19, 19), (17, 17, 17), (17, 17, 20), (17, 18, 19), (18, 18, 18)] r0 reps 24
+hits 8170
+r0 0: w0=18 classes=78 lambda=2214 keys=1539 generated=3  (l2.c: 78 2214 1539 3) OK
+r0 1: w0=18 classes=8 lambda=648 keys=648 generated=1  (l2.c: 8 648 648 1) OK
+r0 2: w0=15 classes=15 lambda=1215 keys=1053 generated=4  (l2.c: 15 1215 1053 4) OK
+r0 3: w0=16 classes=161 lambda=13041 keys=11097 generated=1  (l2.c: 161 13041 11097 1) OK
+r0 4: w0=18 classes=16 lambda=1296 keys=1296 generated=1  (l2.c: 16 1296 1296 1) OK
+r0 5: w0=18 classes=18 lambda=1458 keys=1458 generated=1  (l2.c: 18 1458 1458 1) OK
+r0 6: w0=18 classes=27 lambda=2187 keys=2187 generated=1  (l2.c: 27 2187 2187 1) OK
+r0 7: w0=18 classes=17 lambda=1377 keys=1377 generated=1  (l2.c: 17 1377 1377 1) OK
+r0 8: w0=16 classes=129 lambda=10449 keys=10449 generated=1  (l2.c: 129 10449 10449 1) OK
+r0 9: w0=18 classes=82 lambda=2214 keys=1161 generated=7  (l2.c: 82 2214 1161 7) OK
+r0 10: w0=18 classes=78 lambda=2214 keys=1539 generated=3  (l2.c: 78 2214 1539 3) OK
+r0 11: w0=18 classes=78 lambda=2214 keys=1539 generated=1  (l2.c: 78 2214 1539 1) OK
+r0 12: w0=18 classes=82 lambda=2214 keys=1161 generated=13  (l2.c: 82 2214 1161 13) OK
+r0 13: w0=18 classes=324 lambda=8676 keys=2889 generated=112  (l2.c: 324 8676 2889 112) OK
+r0 14: w0=18 classes=14 lambda=1134 keys=1053 generated=1  (l2.c: 14 1134 1053 1) OK
+r0 15: w0=15 classes=104 lambda=2916 keys=2133 generated=34  (l2.c: 104 2916 2133 34) OK
+r0 16: w0=17 classes=5 lambda=405 keys=405 generated=1  (l2.c: 5 405 405 1) OK
+r0 17: w0=15 classes=84 lambda=2268 keys=1215 generated=28  (l2.c: 84 2268 1215 28) OK
+r0 18: w0=12 classes=79 lambda=2241 keys=1539 generated=20  (l2.c: 79 2241 1539 20) OK
+r0 19: w0=18 classes=102 lambda=2862 keys=2106 generated=3  (l2.c: 102 2862 2106 3) OK
+r0 20: w0=18 classes=102 lambda=2862 keys=2106 generated=1  (l2.c: 102 2862 2106 1) OK
+r0 21: w0=18 classes=324 lambda=8676 keys=2889 generated=37  (l2.c: 324 8676 2889 37) OK
+r0 22: w0=17 classes=1 lambda=81 keys=81 generated=1  (l2.c: 1 81 81 1) OK
+r0 23: w0=18 classes=1040 lambda=9360 keys=1040 generated=279  (l2.c: 1040 9360 1040 279) OK
+L2 second check: counts identical for all r0: True; generated G=555; distinct invariants among generated G: 23; l2.c reps: 23 with 23 distinct invariants; generated-invariant set == reps-invariant set: True
+exit=0

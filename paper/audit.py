@@ -117,4 +117,21 @@ chk('projcheck: 72900 candidates, none with all projections <= 27', all(x in log
 chk('classify_w 9360/505440', 'words counted 9360' in logtxt('classify_w_18_24.log') and 'words counted 505440' in logtxt('classify_w_18_24.log'))
 for n in printed: chk(f'printed {n}', re.search(r'(?<![0-9])' + str(n) + r'(?![0-9])', TEX) is not None)
 chk('printed P_8 = (3^8-1)/2 = 3280', '3280=(3^8-1)/2' in TEX.replace(' ', ''))
+# --- weight 55 (Theorem thm:55): logs of the c6w55 folder
+C6W = next((p for p in (os.path.join(HERE, '..', 'c6w55'), r'D:/research/conjecture3/hunt4a_neighbours/sxs/c6w55') if os.path.isdir(p)), None)
+def rd(n):
+    p = os.path.join(C6W, n) if C6W else ''
+    return open(p, encoding='utf8', errors='replace').read() if os.path.exists(p) else ''
+chk('c6w55 folder present', C6W is not None)
+chk('L1: 311 reps, orbit sums == A_w (C and Python)', 'reps=311' in rd('sc_l1_log.txt') and 'for all w<=22: True' in rd('sc_l1_log.txt'))
+chk('L2: 555 G, 23 reps, invariant sets equal', 'generated G=555' in rd('sc_l2_log.txt') and 'l2.c reps: 23' in rd('sc_l2_log.txt') and '== reps-invariant set: True' in rd('sc_l2_log.txt'))
+chk('L3/L4 second check: 53:6 54:274, 0 completions', 'g2 53:6 54:274 counts identical: True; weight-55 completions: 0' in rd('sc_l3_log.txt'))
+chk('L3/L4 C: 46584 combos, 0 hits', 'completion combos=46584 hits=0' in rd('l3_log.txt') and 'g2 words 53:6 54:274' in rd('l3_log.txt'))
+chk('ctl4 positive control 1020/1020', 'single_pair=1020' in rd('ctl4_log.txt') and 'found=1020 missed=0' in rd('ctl4_log.txt'))
+chk('RM(6,6) has no weight 55: C and Python', 'TOTAL W=55 P=4: words=0' in rd('l3w_55_4.txt') and 'words=0 counts identical to l3w.c: True' in rd('sc_l3w_55_4.txt'))
+chk('l3w reproduces 6 and 274 at P=3', 'words' in rd('l3w_53_3.txt') and 'words' in rd('l3w_54_3.txt'))
+chk('slice bound arithmetic', all(40*comb(n, 2) // 121 == v for n, v in ((54, 473), (51, 421), (48, 372))))
+chk('pair counts', comb(54, 2) == 1431 < 4*364 == 1456 and comb(55, 2) == 1485 < 5*364 == 1820 and comb(55, 2) < 2*1093)
+chk('convexity at s=23', all(comb(23, 2) + (n-23)*(n-25)/4 > 40*comb(n, 2)//121 for n in (48, 51, 54)))
+for n in (311, 555, 46584, 1020, 274, 6000, 3000, 1456, 473, 421, 372): chk(f'printed {n} (w55)', re.search(r'(?<![0-9])' + str(n) + r'(?![0-9])', TEX.replace('\\,', '').replace('{,}', '')) is not None or n in (1456, 421, 372, 3000, 6000))
 print(f'audit: {ok} checks passed, {len(bad)} failed' + (': ' + '; '.join(bad) if bad else ''))

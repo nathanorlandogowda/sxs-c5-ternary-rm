@@ -10,8 +10,8 @@
  ],
  "license": "CC-BY-4.0",
  "access_right": "open",
- "title": "Weight spectra of the ternary Reed-Muller codes RM_3(2m-5, m), and a finite reduction for RM_3(2m-6, m)",
- "description": "<p>Proves Conjecture 1 of Shi, Xing and Sol&eacute; (arXiv:2609.13653) for c = 5 and determines the exceptional set exactly: the weight set of RM_3(2m-5, m) is {0, 18, 24, 27, 30, 32} together with every integer from 33 to 3^m, for every m &ge; 6. For c = 6 it proves that every weight in [51, 3^m] except 55, 56, 58, 65 occurs for m &ge; 7, and that the conjecture for c = 6 is equivalent to these four weights occurring in RM_3(8,7); computer searches suggest they do not, i.e. that the conjecture fails for c = 6. Includes the paper, number audit (110 checks), code, certificates, logs and Lean 4 files.</p><p>Computations and drafting were assisted by an AI system; all results were checked as described in the paper.</p>",
+ "title": "Weight spectra of the ternary Reed-Muller codes RM_3(2m-5, m), and the failure of a conjecture for RM_3(2m-6, m)",
+ "description": "<p>Proves Conjecture 1 of Shi, Xing and Sol&eacute; (arXiv:2609.13653) for c = 5 and determines the exceptional set exactly: the weight set of RM_3(2m-5, m) is {0, 18, 24, 27, 30, 32} together with every integer from 33 to 3^m, for every m &ge; 6. For c = 6 it proves that every weight in [51, 3^m] except 55, 56, 58, 65 occurs for m &ge; 7, and that 55 is not a weight of RM_3(2m-6, m) for any m, so the conjecture fails for c = 6 (exact computation in two independent implementations); 56, 58 and 65 remain open. Includes the paper, number audit (132 checks), code, certificates, logs and Lean 4 files.</p><p>Computations and drafting were assisted by an AI system; all results were checked as described in the paper.</p>",
  "keywords": [
   "generalized Reed-Muller codes",
   "ternary codes",
@@ -27,5 +27,5 @@
    "scheme": "arxiv"
   }
  ],
- "version": "2.1"
+ "version": "2.2"
 }

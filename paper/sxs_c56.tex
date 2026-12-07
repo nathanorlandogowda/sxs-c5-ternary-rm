@@ -1,7 +1,9 @@
-\documentclass[11pt]{article}
+% Cryptography and Communications (Springer Nature) -- class sn-jnl, numbered references; compiles with the official sn-jnl.cls
+% (build copy without the breakurl package, which Tectonic cannot run); paper_article_check.tex is the plain-article twin.
+\documentclass[11pt]{article}\usepackage[margin=1in]{geometry}\usepackage[hidelinks]{hyperref}
 \usepackage{amsmath,amssymb,amsthm}
-\usepackage[margin=1in]{geometry}
 \usepackage{url}
+
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -9,29 +11,16 @@
 \newtheorem{conjecture}[theorem]{Conjecture}
 \theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
 \newcommand{\RM}{\mathrm{RM}}\newcommand{\wt}{\mathrm{wt}}\newcommand{\F}{\mathbb{F}}
-
-\title{Weight spectra of the ternary Reed--Muller codes $\RM_3(2m-5,m)$,\\ and a finite reduction for $\RM_3(2m-6,m)$}
-\author{Nathan Orlando Gowda\\ Universitas Padjadjaran}
-\date{6 December 2026}
-
 \begin{document}
-\maketitle
-
-\begin{abstract}
-Shi, Xing and Sol\'e conjectured that for every fixed $c\ge 2$ and all large $m$ the weight spectrum of
-$\RM_3(2m-c,m)$ is $\{0\}\cup A_c\cup[2d_c-3,3^m]$ for a finite set $A_c$, where $d_c$ is the minimum distance, and
+\title{Weight spectra of the ternary Reed--Muller codes $\RM_3(2m-5,m)$,\\ and the failure of a conjecture for $\RM_3(2m-6,m)$}\author{N. O. Gowda}\date{}
+\maketitle\begin{abstract}Shi, Xing and Sol\'e conjectured that for every fixed $c\ge 2$ and all large $m$ the weight spectrum of
+$\RM_3(2m-c,m)$ is $\{0\}\cup A_c\cup[2d_c-3,3^m]$ for a finite set $A_c\subseteq[d_c,2d_c-4]$, where $d_c$ is the minimum distance, and
 they proved this for $c=3,4$. We prove it for $c=5$ and determine $A_5=\{18,24,27,30,32\}$, so that
 $\wt(\RM_3(2m-5,m))=\{0,18,24,27,30,32\}\cup[33,3^m]$ for all $m\ge6$. The gap $19,\dots,23$ has a short counting
 proof, given the spectra for $c=3,4$. The weights $25,26,28,29,31$ are excluded by a projection lemma, which bounds the
 dimension of a smallest word of such a weight by $6$, followed by an exact finite computation in two independent
-implementations. For $c=6$, every weight in $[51,3^m]$ other than $55,56,58,65$ occurs for $m\ge7$, and the same lemma reduces the
-conjecture to four weights: it holds if and only if $55$, $56$, $58$ and $65$ are weights of $\RM_3(8,7)$, a single
-code of length $2187$. Extensive but non-exhaustive searches did not find any of these four weights, which suggests
-that the conjecture fails for $c=6$.
-
-\medskip\noindent\textit{Keywords:} generalized Reed--Muller codes, weight spectrum, ternary codes, projection.
-\quad\textit{MSC 2020:} 94B05, 94B65, 11T71.
-\end{abstract}
+implementations. For $c=6$, every weight in $[51,3^m]$ other than $55,56,58,65$ occurs for $m\ge7$, and we prove that $55$ is not a weight of $\RM_3(2m-6,m)$ for any $m$, so that the conjecture fails for $c=6$. The proof combines the projection lemma with a short counting argument and an exact finite computation, run in two independent implementations. Whether $56$, $58$ and $65$ are weights of $\RM_3(8,7)$ remains open; extensive but non-exhaustive searches found none of them.\end{abstract}
+%%FRONT-END
 
 \section{Introduction}
 The weights of generalized Reed--Muller codes are known only in special ranges: the minimum distance (Kasami, Lin
@@ -39,8 +28,7 @@ and Peterson \cite{KLP}; Delsarte, Goethals and MacWilliams \cite{DGM}), the sec
 the third \cite{Led3}; for binary Reed--Muller codes the weights below $2d$ were determined by Kasami and Tokura
 \cite{KT}. Shi, Xing and Sol\'e \cite{SXS} recently asked for the complete weight set of the high-rate ternary
 codes $\RM_3(2m-c,m)$ for fixed $c$, and conjectured that it is an interval above $2d_c-3$ together with a finite
-exceptional set below. We settle the first open case $c=5$ completely, and reduce the next case $c=6$ to a finite
-question about one code, which our computations suggest has a negative answer. Our proof for $c=5$ uses the
+exceptional set below. We settle the first open case $c=5$ completely, and show that it fails for $c=6$: we reduce that case to a finite question about one code and prove, by a counting argument and an exact computation, that $55$ is not a weight. Our proof for $c=5$ uses the
 spectra for $c=3,4$ from \cite{SXS}, but not the SMT computation used there (Remark~\ref{rem:c4}).
 
 Let $C_c(m)=\RM_3(2m-c,m)$ and $W_c(m)=\wt(C_c(m))$. By Kasami, Lin and Peterson \cite{KLP}, the minimum distance is
@@ -54,6 +42,8 @@ and posed the following.
 For each $c\ge2$ there are $m_0(c)\ge c$ and $A_c\subseteq[d_c,2d_c-4]$ such that
 $W_c(m)=\{0\}\cup A_c\cup[2d_c-3,3^m]$ for all $m\ge m_0(c)$.
 \end{conjecture}
+\medskip\noindent\textbf{Example.} Take $c=5$ and $m=4$, so that $C_5(4)=\RM_3(3,4)$ is a ternary code of length $81$ with $d_5=18$. Its words of weight $18$, $24$ and $27$ number $9360$, $505440$ and $1366800$, and, as we show, it has no word of weight $19,\dots,23$, $25$ or $26$ (the weights are counted by the programs of Appendix~\ref{sec:comp}). The weights $18,24,27$ are the start of the exceptional set $A_5$ below, while from $33$ on every integer occurs once $m\ge6$.
+
 For $c=5$ we have $d_5=18$ and $2d_5-3=33$. Our results are as follows.
 \begin{theorem}\label{thm:gap}
 For every $m\ge1$, no codeword of $\RM_3(2m-5,m)$ has weight $19,20,21,22$ or $23$.
@@ -76,10 +66,9 @@ For $c=6$ we have $d_6=27$ and $2d_6-3=51$. Put $E=\{55,56,58,65\}$.
 $A_6=W_6(7)\cap[27,50]$.
 \end{enumerate}
 \end{theorem}
-Conjecture~\ref{conj:c6} in Section~\ref{sec:c6} states that none of $55,56,58,65$ is a weight of $\RM_3(8,7)$, which
-would disprove Conjecture~\ref{conj} for $c=6$. Section~\ref{sec:tools} collects the tools, Sections~\ref{sec:gap},
+Theorem~\ref{thm:55} shows that $55$ is not a weight of $\RM_3(8,7)$, so Conjecture~\ref{conj} fails for $c=6$; the other three weights $56,58,65$ of $E$ remain undecided (Conjecture~\ref{conj:c6} in Section~\ref{sec:c6}). Section~\ref{sec:tools} collects the tools, Sections~\ref{sec:gap},
 \ref{sec:int} and~\ref{sec:main} prove the results for $c=5$, Section~\ref{sec:c6} treats $c=6$, and
-Section~\ref{sec:comp} describes the computations.
+Appendix~\ref{sec:comp} describes the computations: every finite search and every certificate was run by two independent programs, the arithmetic of the proofs for $c=5$ and of the dimension bounds for $c=6$ was also checked in Lean~4 (the arithmetic of Theorem~\ref{thm:55} was not), and all files are archived on Zenodo.
 
 \section{Notation and tools}\label{sec:tools}
 $\RM_3(r,m)$ is the code of value tables on $\F_3^m$ of polynomials of degree at most $r$ with every exponent at most
@@ -93,7 +82,7 @@ $\RM_3(r,D)$ and every weight.
 \textit{Lifting.} If $f\in C_c(m)$ then $f\cdot(1-x_{m+1}^2)\in C_c(m+1)$ has the same weight, so
 $W_c(m)\subseteq W_c(m+1)$.
 
-\textit{Three-sum lemma} \cite[Prop.~1]{SXS} (see also \cite[Cor.~25]{SLNS}): $W_c(m+1)\supseteq W_c(m)+W_c(m)+W_c(m)$.
+\textit{Three-sum lemma} \cite[Prop.~1]{SXS} : $W_c(m+1)\supseteq W_c(m)+W_c(m)+W_c(m)$.
 
 \begin{lemma}[slices]\label{lem:slice}
 Let $f\in C_c(D)$ and write $f=g_0+x_1g_1+x_1^2g_2$ with $g_i$ in $x_2,\dots,x_D$. Let $a,b,e$ be the restrictions to
@@ -222,7 +211,7 @@ linear algebra. So Theorem~\ref{thm:gap} and Lemma~\ref{lem:zero} do not depend 
 \end{remark}
 
 \paragraph{Low weights of $\RM_3(3,4)$.}
-An exhaustive enumeration (Section~\ref{sec:comp}) shows that its nonzero weights below $27$ are $18$ and $24$. The
+An exhaustive enumeration (Appendix~\ref{sec:comp}) shows that its nonzero weights below $27$ are $18$ and $24$. The
 words of weight $18$ form a single orbit under $\mathrm{AGL}(4,3)\times\F_3^*$, that of $N_{18}=(y_1^2-1)y_2$
 ($9360$ words). The words of weight $24$ form the orbit of $N_{24}=y_1y_2y_3$ ($505440$ words). The words of weight
 $27$ form exactly three orbits ($240+18720+1347840$ words), with representatives
@@ -230,7 +219,10 @@ $R_0=y_4(1-y_4)$, $R_1=y_4(1+y_1^2-y_4)$ and $R_2=y_4(y_1^2+y_2-y_4-y_2y_4)$. He
 are the known minimum and second weights \cite{DGM,Rol,Led}, and $27$ attains Leducq's upper bound for the
 third weight \cite{Led3}. We do not use these results: the computation above is self-contained.
 
-\paragraph{The case $D=5$.}
+\begin{lemma}[The case $D=5$, computer-assisted]\label{lem:D5}
+With $w$, $D=D(w)$, $f$ and $S$ as above, $D\ne5$.
+\end{lemma}
+\begin{proof}
 Each $F_v$ lies in $\RM_3(3,4)$ and, by Lemma~\ref{lem:zero}, has weight in $\{18,24,27,30\}\cap[0,w-1]$.
 \begin{itemize}
 \item $w=25,26$: the weight is $18$ or $24$.
@@ -248,11 +240,16 @@ $3$ if $g_1(y)=0\ne g_0(y)$, and $0$ otherwise. Hence
 \[w=|T|+\textstyle\sum_{y\in T}\xi(y)+2j_1+3j_0,\]
 where $j_1$ and $j_0$ count the fibres outside $T$ of the second and third kind. In particular $g_1$ has at most
 $(w-|T|)/2$ nonzero values outside $T$. For each $g_1\in\RM_3(4,4)$ of this kind, the remaining conditions on
-$\xi$ and on $g_0$ outside $T$ are linear: $g_0\in\RM_3(5,4)$, that is, $15$ parity checks. Section~\ref{sec:comp}
+$\xi$ and on $g_0$ outside $T$ are linear: $g_0\in\RM_3(5,4)$, that is, $15$ parity checks. Appendix~\ref{sec:comp}
 describes the exhaustive search. It finds no word of weight $25$, $26$, $28$, $29$ or $31$, while it does find
 the known weights $24$, $27$ and $30$.
 
-\paragraph{The case $D=6$.}
+\end{proof}
+
+\begin{lemma}[The case $D=6$, computer-assisted]\label{lem:D6}
+With $w$, $D=D(w)$, $f$ and $S$ as above, $D\ne6$.
+\end{lemma}
+\begin{proof}
 Here $w\in\{28,29,31\}$. By the case $D=5$, Theorem~\ref{thm:gap} and Lemma~\ref{lem:zero},
 $\ell_v\in w-\{18,24,27,30\}$. A direction with $n_v=1$ has $\ell_v=1$ if its pair has equal values, and $\ell_v=2$
 if the values are opposite. There are $a\ge 2P_6-\binom w2=728-\binom w2$ such directions.
@@ -282,7 +279,11 @@ choice of the exceptional fibre; membership of $g_0$ in $\RM_3(7,5)$ is a linear
 projections of weight at most $27$, contrary to the first item. Either argument closes the case.
 \end{itemize}
 \end{itemize}
-Finally $D\ge7$ is impossible, since $P_7=1093>\binom{31}2$.\qed
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+We have $D\ge5$ because every weight of $C_5(4)$ is divisible by $3$ (Ax's theorem), $D\le6$ by the bound $P_D\le\binom w2$ (since $P_7=1093>\binom{31}2=465$), and $D\ne5,6$ by Lemmas~\ref{lem:D5} and~\ref{lem:D6}. So no weight $w\in\{25,26,28,29,31\}$ occurs.
+\end{proof}
 
 \section{The case $c=6$}\label{sec:c6}
 For $f\in C_c(D)$ with support $S$, define $n_v$, $\ell_v$ and $F_v$ as in Section~\ref{sec:main}.
@@ -301,10 +302,10 @@ For instance, every weight below $2d_c-3$ is decided in bounded dimension, so $A
 $W_c(D^*)\cap[d_c,2d_c-4]$ with $D^*$ the largest $D$ such that $(3^D-1)/2\le\binom{2d_c-4}2$.
 
 \paragraph{Proof of Theorem~\ref{thm:c6}.}
-(1) The certificate consists of $611$ explicit words of $\RM_3(6,6)$, found by the search described below. Their
-weights are $27,36,45,48$ and every $x\in[51,391]\setminus E$, together with further weights up to $729$. Every word
+(1) The certificate consists of $611$ explicit words of $\RM_3(6,6)$ (one of them the zero word), found by the search described below. Their
+weights are $27,36,45,48$ and every $x\in[51,391]\setminus E$, together with $269$ further weights in $[393,729]$ (the largest is $729$). Every word
 was checked by two independent degree computations: a ternary M\"obius butterfly in C and a Lagrange contraction
-in NumPy (Section~\ref{sec:comp}). By the three-sum lemma, $W_6(7)\supseteq\{a_1+a_2+a_3: a_i\in W_6(6)\cup\{0\}\}$, and a direct computation
+in NumPy (Appendix~\ref{sec:comp}). By the three-sum lemma, $W_6(7)\supseteq\{a_1+a_2+a_3: a_i\in W_6(6)\cup\{0\}\}$, and a direct computation
 (done in C and in Python) shows that this set contains $[51,2187]\setminus E$. For $m\ge7$, put $t=3^m\ge2187$, assume
 $[51,t]\setminus E\subseteq W_6(m)$, and let $x\in[51,3t]\setminus E$. If $x\le t$, then $x\in W_6(m+1)$ by lifting. If $x>t$, then $x$ is the sum of three terms,
 each $0$ or in $[51,t]\setminus E$:
@@ -326,6 +327,50 @@ Proposition~\ref{prop:bound} with $\binom{50}2=1225<3280$, every weight below $5
 $W_6(7)$, so $W_6(m)\cap[27,50]=W_6(7)\cap[27,50]$ for $m\ge7$. Conversely, if Conjecture~\ref{conj} holds for $c=6$,
 then each $w\in E$ is a weight for large $m$, so $w\in W_6(7)$ by (2).\qed
 
+
+\paragraph{The weight $55$.}
+\begin{theorem}\label{thm:55}
+No codeword of $\RM_3(2m-6,m)$ has weight $55$, for any $m$. Consequently Conjecture~\ref{conj} fails for $c=6$.
+\end{theorem}
+By Theorem~\ref{thm:c6}(2) it suffices to show that $55\notin\wt(\RM_3(8,7))$, and then Theorem~\ref{thm:c6}(3) gives the second claim.
+Throughout this paragraph $\RM_3(r,m)$ is the set of functions $\F_3^m\to\F_3$ given by reduced polynomials of degree at most $r$, and $|g|$ is the size of the support of $g$. For a direction $v$ let
+$\mathrm{pairs}_v(S)$ be the number of unordered pairs $\{p,q\}\subseteq S$ with $q-p\in\langle v\rangle$; a $v$-line meeting $S$ in $j$ points contributes $\binom j2$.
+Lemma~\ref{lem:proj} (valid for every $c$) says that $F_v(y)=\sum_{t}f(y+tv)$, a function on $\F_3^m/\langle v\rangle$, lies in $\RM_3(r-2,m-1)$ when $f\in\RM_3(r,m)$.
+Two facts will be used. If $f\in\RM_3(r,m)$ vanishes outside an affine subspace $U$ of dimension $d$, then $f=f|_U\prod_{i>d}(1-x_i^2)$ in suitable coordinates, so $f|_U\in\RM_3(r-2(m-d),d)$. And by Ax's theorem~\cite{Ax} every weight of $\RM_3(4,5)$ and of $\RM_3(2,4)$ is divisible by $3$.
+
+\begin{lemma}\label{lem:55a}
+Suppose $f\in\RM_3(8,7)$ has weight $55$ and $55\notin W_6(6)$. Then the support of $f$ affinely spans $\F_3^7$, every direction $v$ has $\mathrm{pairs}_v\ge1$, and some direction has $\mathrm{pairs}_v=1$. For such a $v$ the function $g_2=-F_v\in\RM_3(6,6)$ has weight $54$ if the two values of $f$ on the pair line are equal and $53$ if they are opposite.
+\end{lemma}
+\begin{proof}
+Let $d$ be the dimension of the affine span of the support. By the second fact, $f|_U$ lies in $\RM_3(6,6)$, $\RM_3(4,5)$, $\RM_3(2,4)$, $\RM_3(0,3)$ or is zero according as $d=6,5,4,3$ or $\le2$. A weight-$55$ word is impossible for $d\le5$: $3\nmid55$ rules out $d=5,4$, the weights of $\RM_3(0,3)$ are $0$ and $27$, and for $d\le2$ the code is zero. So $d\ge6$, and $d=6$ would give $55\in W_6(6)$. Hence $d=7$.
+If $\mathrm{pairs}_v=0$, every $v$-line meets the support in at most one point, so $|F_v|=55$ and $F_v\in\RM_3(6,6)$, contrary to assumption. Since every pair lies on exactly one line, $\sum_v\mathrm{pairs}_v=\binom{55}2=1485<2\cdot1093$, so some direction has $\mathrm{pairs}_v\le1$, hence $=1$; a $3$-point line would contribute $3$. The $53$ lines with one point have nonzero sum; the pair line has sum $2a\ne0$ if its values are equal and $0$ if they are opposite.
+\end{proof}
+
+\begin{lemma}\label{lem:55b}
+Let $g\in\RM_3(6,6)$ have weight $k\in\{53,54,55\}$ and put $P=3$ if $k\le54$, $P=4$ if $k=55$. Then some direction $u$ has $\mathrm{pairs}_u\le P$. Writing $g=A+tB+t^2G$ in coordinates with $u=e_6$, we have $G=-F_u\in\RM_3(4,5)$, $B\in\RM_3(5,5)$, $A\in\RM_3(6,5)$ and $|G|\in\{48,51,54\}$.
+\end{lemma}
+\begin{proof}
+$\sum_u\mathrm{pairs}_u=\binom k2<(P+1)\cdot364$ (namely $1431<1456$ and $1485<1820$), and $364$ is the number of directions. A two-point $u$-line loses $1$ point in the projection if its values are equal and $2$ if opposite; a three-point line loses $2$ (values $a,a,-a$) or $3$ (values $a,a,a$). With at most $P$ pairs the total loss is at most $6$ if $k\le54$ and at most $8$ if $k=55$, so $|G|\in[47,55]$, and $|G|$ is divisible by $3$ by Ax's theorem. For $k\le 54$ this gives $|G|\in\{48,51,54\}$; for $k=55$ the same values are the only multiples of $3$ in $[47,55]$.
+\end{proof}
+
+\begin{lemma}\label{lem:55c}
+Let $G\in\RM_3(4,5)$ have weight $n\in\{48,51,54\}$. There is a nonzero linear form $\lambda$ such that with the slices $r_i=G|_{\{\lambda=i\}}\in\RM_3(4,4)$ ($i\in\F_3$) one has $\sum_i\binom{|r_i|}2\le\lfloor40\binom n2/121\rfloor$. Moreover $r_1-r_0,\,r_2-r_0\in\RM_3(3,4)$ and $r_0+r_1+r_2\in\RM_3(2,4)$, and $|r_i|\le22$ for all $i$.
+\end{lemma}
+\begin{proof}
+A pair of points lies in a common slice of $\lambda$ exactly when $\lambda$ vanishes on their difference, which happens for $40$ of the $121$ classes of forms. Summing over the classes shows that the average of $\sum_i\binom{|r_i|}2$ is $40\binom n2/121$, and the minimum is at most the average. Write $G=a+\lambda b+\lambda^2c$ with $\deg a\le4$, $\deg b\le3$, $\deg c\le2$ in coordinates with $\lambda=t$; substituting $t=0,1,2$ gives the stated relations. If some slice had weight $s\ge23$ the other two would sum to $n-s$, and convexity gives $\sum_i\binom{|r_i|}2\ge\binom s2+(n-s)(n-s-2)/4$, which is increasing in $s$ for $s\ge23$ and already exceeds the bound at $s=23$ ($477.75>473$, $435>421$, $396.75>372$ for $n=54,51,48$).
+\end{proof}
+
+\begin{proposition}[computer-assisted]\label{prop:55d}
+(i) Up to $\mathrm{AGL}(5,3)\times\F_3^*$ there are exactly $23$ functions $G\in\RM_3(4,5)$ of weight $48$, $51$ or $54$ that admit slices as in Lemma~\ref{lem:55c} (three of weight $48$, three of weight $51$, seventeen of weight $54$).
+(ii) $\RM_3(6,6)$ has no word of weight $55$.
+(iii) The words $g_2\in\RM_3(6,6)$ of weight $53$ or $54$ with at most three pairs on $e_6$-lines and $-F_{e_6}$ among these $23$ functions fall, modulo the normalisations $B\mapsto B+\ell G$ ($\ell$ affine) and $t\mapsto-t$ described below, into $6$ classes of weight $53$ and $274$ of weight $54$, and none of them extends, as in Lemma~\ref{lem:55a}, to a word of $\RM_3(8,7)$ of weight $55$ with a single pair on the lines in the direction of the projection.
+\end{proposition}
+Section~\ref{sec:comp} (``The search for weight $55$'') describes the computation. Part (i) first enumerates the words of $\RM_3(4,4)$ of weight at most $22$ up to $\mathrm{AGL}(4,3)\times\F_3^*$ ($311$ classes) and combines the admissible slice triples. Part (ii) enumerates, for each of the $23$ functions $G$, all $g=A+tB+t^2G$ of weight $55$ with at most four pairs on $e_6$-lines; an equivalence of $G$ extends to an affine map of $\F_3^6$ fixing the direction $e_6$, so no generality is lost. Part (iii) is the same enumeration with target $53,54$ and at most three pairs, followed by the completion to $\RM_3(8,7)$. The normalisations are harmless: the substitutions $t\mapsto t+\ell(y)$ and $t\mapsto-t$ in $g=A+tB+t^2G$, the affine maps of $\F_3^5$ and the multiplication by $\F_3^*$ are induced by affine automorphisms of $\F_3^6$ fixing the direction $e_6$ (and by scalars), which extend to affine automorphisms of $\F_3^7$ fixing the direction $v$ of Lemma~\ref{lem:55a}; they preserve degrees, weights and pair counts.
+
+\begin{proof}[Proof of Theorem~\ref{thm:55}]
+Suppose $55\in\wt(\RM_3(8,7))$. By Proposition~\ref{prop:55d}(ii), $55\notin W_6(6)$. Lemma~\ref{lem:55a} gives a word $f$ of weight $55$ with a direction $v$ such that $g_2=-F_v$ has weight $53$ or $54$ and lies in $\RM_3(6,6)$. By Lemmas~\ref{lem:55b} and~\ref{lem:55c}, after an affine change of coordinates (and the normalisations above) $g_2$ is one of the words enumerated in Proposition~\ref{prop:55d}(iii), and none of these extends. This is a contradiction.
+\end{proof}
+
 \paragraph{A smallest witness.} The following necessary conditions are not used in any proof. Let $w\in E$ and let $f\in C_6(D)$ have weight $w$ with $D=D(w)\in\{6,7\}$. Then
 every direction carries a pair of the support. No projection $F_v$ vanishes. Indeed, if $g_2=0$, then
 $w=2|g_1|+3j$ with $g_1\in C_5(D-1)$ and $|g_1|\le32$. By Theorems~\ref{thm:gap} and~\ref{thm:main},
@@ -343,19 +388,15 @@ weight in $[51,100]$ except exactly $55$, $56$, $58$ and $65$. Below $51$ it fou
 Every recorded word was degree-checked. These searches are not exhaustive: they reach only sums of at most three
 product words.
 \begin{conjecture}\label{conj:c6}
-$E\cap\wt(\RM_3(8,7))=\emptyset$, so that Conjecture~\ref{conj} fails for $c=6$. More strongly, we conjecture that for all $m\ge7$
+None of $56,58,65$ is a weight of $\RM_3(8,7)$. The pool searches above suggest more strongly that for all $m\ge7$
 \[\wt\bigl(\RM_3(2m-6,m)\bigr)=\{0,27,36,45,48\}\cup\bigl([51,3^m]\setminus\{55,56,58,65\}\bigr).\]
 \end{conjecture}
 
 \begin{remark}
-By Theorem~\ref{thm:c6}, Conjecture~\ref{conj:c6} is a statement about a single code of length $2187$, and the
-argument of Section~\ref{sec:main} applies in principle. The proof of Theorem~\ref{thm:main} needed the
-words of weight at most $27$ of $\RM_3(3,4)$, which fall into a handful of orbits, and $72900$ words of weight $30$
-of $\RM_3(5,5)$. The analogous proof here needs the
-words of weight at most $64$ of $\RM_3(6,6)$ (length $729$) up to $\mathrm{AGL}(6,3)$, and those of weight at most
-$63$ of $\RM_3(4,5)$. This is a much larger computation, and we leave it open.
+By Theorem~\ref{thm:c6}, Conjecture~\ref{conj:c6} is a statement about the single code $\RM_3(8,7)$ of length $2187$. The proof of Theorem~\ref{thm:55} is an instance of the method of Section~\ref{sec:main}: it needs only the words of weight at most $22$ of $\RM_3(4,4)$, because $55$ is small relative to the number of directions. For $w=56,58,65$ the slice bound and the pair budget grow, and we estimate (without proof) that the same computation is roughly $3$ to $30$ times larger, which is still feasible; we leave these three weights open.
 \end{remark}
 
+\appendix
 \section{Computations}\label{sec:comp}
 All programs, certificates, logs and Lean sources are in the supplementary archive (see the data availability statement).
 Every word reported as found was rebuilt and its weight and degree were checked directly.
@@ -398,20 +439,21 @@ $\deg\le2m-6$. It keeps $4000$ distinct words of weight at most $60$, and record
 all combinations $a\pm b$ and among $2\cdot10^7$ random combinations of three words. It was run with seeds $1,2,3$
 at $m=6$ and seeds $1,2,3,4$ at $m=7$.
 
+\paragraph{The search for weight $55$.} Programs, logs and the reproduction commands are in the folder \texttt{c6w55} of the archive. \emph{Level 1} (\texttt{l1.c}) enumerates the words of $\RM_3(4,4)$ of weight at most $22$ up to $\mathrm{AGL}(4,3)\times\F_3^*$: $311$ orbit representatives, whose orbit sums equal the exact counts $A_w$ (computed by a ternary FFT, total $3^{50}$); the second program (\texttt{sc\_l1.py}) recomputes $A_w$ by MacWilliams' identity from the distribution of $\RM_3(3,4)$ and finds the same sums for all $w\le22$. \emph{Level 2} (\texttt{l2.c}) combines the admissible slice triples ($21$ triples, $24$ representatives $r_0$, $555$ candidate functions $G$) and reduces them to $23$ classes by an exact equivalence test, with a positive control (3000 of 3000 random words recovered); \texttt{sc\_l2.py} sweeps $\mathrm{GL}(4,3)$ independently and agrees on all $24$ values of $r_0$ and, using an affine-invariant (line-type histograms over the $121$ directions) instead of an equivalence test, on the set of $23$ invariants. \emph{Level 3} (\texttt{l3.c}) enumerates, for each of the $23$ functions $G$, all $g_2=A+tB+t^2G$ of weight $53$ or $54$ with at most three pairs on $e_6$-lines ($6$ and $274$ classes modulo the normalisations, $1$ and $21$ orbit representatives; controls: 6000 of 6000 on two samples), and \texttt{sc\_l3.py} agrees on the number of words for every $G$. \emph{Level 4} (\texttt{comp.h}) tests whether such a $g_2$ is the projection of a word of weight $55$ of $\RM_3(8,7)$, a linear-algebra problem in the coefficients of the lift, for words with a single pair on the lines in the direction of the projection (the equal-value case for weight $54$, the opposite-value case for weight $53$); there were $46\,584$ completion problems and none has a solution, the independent implementation agrees, and the positive control (\texttt{ctl4.c}) recovered all $1020$ of $1020$ genuine lifts. Finally the program \texttt{l3w.c} repeats Level 3 with target weight $55$ and at most four pairs: no word (about $6.8\cdot10^6$ search nodes); on target weights $53$ and $54$ it reproduces the numbers $6$ and $274$ above. The Python program \texttt{sc\_l3w.py} agrees on every $G$.
+
 \paragraph{Formal verification.} The arithmetic of Theorem~\ref{thm:gap} (admissible splits and the modular
 contradiction), of the proof of Theorem~\ref{thm:main} (Lemma~\ref{lem:zero}, the dimension caps, the counting in the cases
 $D=5$ and $D=6$, the pigeonhole count and the mod-$3$ step) and of Section~\ref{sec:c6} (the dimension bounds, the
 non-divisibility by $3$, the vanishing-projection arithmetic, the exclusion of gluing and both induction steps) is
-formalised in Lean~4 with Mathlib, using only the standard axioms. The exhaustive searches themselves are not
+formalised in Lean~4 with Mathlib. The exhaustive searches themselves are not
 formalised. A script recomputes every number printed in this paper, or checks it against the logs, and compares it with
 the source.
 
 \section*{Declarations}
 \textbf{Funding.} Not applicable. \textbf{Competing interests.} The author has no competing interests to declare.
-\textbf{Data and code availability.} The certificates, programs, logs and Lean sources are archived with this paper at
-Zenodo, \url{https://doi.org/10.5281/zenodo.24885703} (all versions), and GitHub, \url{https://github.com/nathanorlandogowda/sxs-c5-ternary-rm}. \textbf{Use of AI tools.} Large language model tools assisted
-with the design and writing of the search programs, the Lean formalisation and the editing of the text. The computational claims were checked by two independent programs, except where Section~\ref{sec:comp} says
-otherwise, and every argument was checked by the author.
+\textbf{Data and code availability.} The certificates, programs, logs and Lean sources are archived at Zenodo, \url{https://doi.org/10.5281/zenodo.24885703} (all versions).
+
+\textbf{Use of AI tools.} The author used Claude (Anthropic) for computations, verification code, Lean 4 formalization, proof development and write-up, and text drafting. The author checked all results and takes full responsibility for the paper.
 
 \begin{thebibliography}{99}
 \bibitem{Ax} J.~Ax, Zeroes of polynomials over finite fields, Amer.\ J.\ Math.\ 86 (1964) 255--261.
@@ -421,7 +463,6 @@ otherwise, and every argument was checked by the author.
 \bibitem{Led} E.~Leducq, Second weight codewords of generalized Reed--Muller codes, Cryptogr.\ Commun.\ 5 (2013) 241--276. \url{https://doi.org/10.1007/s12095-013-0084-z}
 \bibitem{Led3} E.~Leducq, On the third weight of generalized Reed--Muller codes, Discrete Math.\ 338 (2015) 1515--1535. \url{https://doi.org/10.1016/j.disc.2015.03.012}
 \bibitem{Rol} R.~Rolland, The second weight of generalized Reed--Muller codes in most cases, Cryptogr.\ Commun.\ 2 (2010) 19--40. \url{https://doi.org/10.1007/s12095-009-0014-2}
-\bibitem{SLNS} M.~Shi, X.~Li, A.~Neri, P.~Sol\'e, How many weights can a cyclic code have?, IEEE Trans.\ Inform.\ Theory 66 (2020) 1449--1459. \url{https://doi.org/10.1109/TIT.2019.2946660}
 \bibitem{SXS} M.~Shi, Z.~Xing, P.~Sol\'e, Weight spectra of some families of GRM codes, arXiv:2609.13653 (2026).
 \end{thebibliography}
 \end{document}
