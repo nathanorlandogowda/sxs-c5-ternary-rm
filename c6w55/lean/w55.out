@@ -1,0 +1,26 @@
+D:/research/conjecture3/hunt4a_neighbours/sxs/c6w55/lean/SxsW55.lean:19:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+D:/research/conjecture3/hunt4a_neighbours/sxs/c6w55/lean/SxsW55.lean:68:10: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:/research/conjecture3/hunt4a_neighbours/sxs/c6w55/lean/SxsW55.lean:60:8: warning: There exists a global instance of type class `Fact (Nat.Prime 3)`.
+Please rely on this instance and remove the `[Fact (Nat.Prime 3)]` assumption.
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+'SxsW55.pigeon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SxsW55.r1_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SxsW55.r2_losses' depends on axioms: [propext, Quot.sound]
+'SxsW55.weight_div3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SxsW55.slices_le22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SxsW55.triples_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SxsW55.triples_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 time=474s

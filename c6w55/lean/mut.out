@@ -1,0 +1,39 @@
+D:/research/conjecture3/hunt4a_neighbours/sxs/c6w55/lean/SxsW55Mut.lean:19:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+D:/research/conjecture3/hunt4a_neighbours/sxs/c6w55/lean/SxsW55Mut.lean:29:53: error: Tactic `decide` proved that the proposition
+  Nat.choose 55 2 < 4 * 364
+is false
+D:/research/conjecture3/hunt4a_neighbours/sxs/c6w55/lean/SxsW55Mut.lean:68:10: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ZMod.card]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:/research/conjecture3/hunt4a_neighbours/sxs/c6w55/lean/SxsW55Mut.lean:60:8: warning: There exists a global instance of type class `Fact (Nat.Prime 3)`.
+Please rely on this instance and remove the `[Fact (Nat.Prime 3)]` assumption.
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+D:/research/conjecture3/hunt4a_neighbours/sxs/c6w55/lean/SxsW55Mut.lean:105:46: error: Tactic `decide` proved that the proposition
+  ∀ n ∈ {48, 51, 54}, ∀ a ∈ W4, ∀ b ∈ W4, adm n a b → (a, b, n - a - b) ∈ L21
+is false
+D:/research/conjecture3/hunt4a_neighbours/sxs/c6w55/lean/SxsW55Mut.lean:108:39: error: Tactic `decide` proved that the proposition
+  #L21 = 21
+is false
+D:/research/conjecture3/hunt4a_neighbours/sxs/c6w55/lean/SxsW55Mut.lean:110:0: error: Invalid name after `end`: Expected `SxsW55Mut`, but found `SxsW55`
+
+Hint: Use current scope name `SxsW55Mut`:
+  end SxsW55M̲u̲t̲
+'SxsW55Mut.pigeon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SxsW55Mut.r1_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SxsW55Mut.r2_losses' depends on axioms: [propext, Quot.sound]
+'SxsW55Mut.weight_div3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SxsW55Mut.slices_le22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SxsW55Mut.triples_complete' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SxsW55Mut.triples_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=1 time=50s
